@@ -1,0 +1,53 @@
+name: 更新科研好主题目录和缩略图
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'themes/*/theme.zip'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: researchgood-theme-catalog
+  cancel-in-progress: false
+
+jobs:
+  catalog:
+    if: github.repository == 'jiahaomax/ResearcherGood_setup' && github.ref == 'refs/heads/main' && !github.event.repository.private
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          persist-credentials: false
+      - name: 检查系统图像与签名库
+        run: |
+          if ! /usr/bin/python3 -c 'from PIL import Image; from cryptography.hazmat.primitives.asymmetric import ed25519'; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends python3-pil python3-cryptography
+          fi
+      - name: 核对签名、生成预览并发布主题
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: /usr/bin/python3 .github/scripts/theme_catalog.py --publish
+      - name: 写回主题目录与介绍图
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- themes/README.md themes/catalog.json themes/*/README.md themes/*/thumbnail.jpg themes/*/images/0*.webp
+          if git diff --cached --quiet; then
+            echo '目录与预览已是最新。'
+            exit 0
+          fi
+          git config user.name 'JiahaoLiu'
+          git config user.email '78532162+jiahaomax@users.noreply.github.com'
+          git commit -m '同步科研好主题目录、开发者与预览图'
+          git log -1 --format=full
+          test "$(git log -1 --format='%an|%ae|%cn|%ce')" = 'JiahaoLiu|78532162+jiahaomax@users.noreply.github.com|JiahaoLiu|78532162+jiahaomax@users.noreply.github.com'
+          test "$(git log -1 --format=%B)" = '同步科研好主题目录、开发者与预览图'
+          gh auth setup-git
+          git push origin HEAD:main
