@@ -2,17 +2,17 @@
 
 开发者　jiahaomax
 
-晨光下的天文台映衬今日安排。雾蓝侧栏与白色阅读区分开，常用操作随手可达。
+麦黄侧栏、杏橘按钮和晨光里的天文台。可在设置中自选强调色和阅读底色。
 
-[下载主题包](https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.38/researchgood-theme-default-0.10.38.zip)　·　[返回全部主题](../)
+[下载主题包](https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.39/researchgood-theme-default-0.10.39.zip)　·　[返回全部主题](../)
 
 | 主题信息 | 详情 |
 | --- | --- |
-| 主题版本 | 0.10.38 |
+| 主题版本 | 0.10.39 |
 | 首次发布 | 2026-11-11 11:24（北京时间） |
-| 最后更新 | 2026-12-14 20:11（北京时间） |
-| 软件兼容范围 | 0.10.38 起，低于 0.11.0 |
-| 下载大小 | 445 KB |
+| 最后更新 | 2026-12-14 21:00（北京时间） |
+| 软件兼容范围 | 0.10.39 起，低于 0.11.0 |
+| 下载大小 | 439 KB |
 
 ## 彩色首页
 
@@ -26,4 +26,4 @@
 
 下载包 SHA-256
 
-ca48ae54fada3129ef81ba5816aa936d522d3f9c2b1460fb7b4b27518b1eb84c
+2bc3e6fd97d5bd22d3abcaee39f9ec512ee8b4acc25a157ac104c6d432b094d1

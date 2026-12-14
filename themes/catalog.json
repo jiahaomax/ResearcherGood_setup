@@ -1,38 +1,38 @@
 {
   "format": 1,
   "repository": "jiahaomax/ResearcherGood_setup",
-  "batch": "0.10.38",
-  "publishedAt": "2026-12-14T12:11:51.058Z",
+  "batch": "0.10.39",
+  "publishedAt": "2026-12-14T13:00:32.424Z",
   "themes": [
     {
       "folder": "default",
       "title": "默认常规",
       "author": "jiahaomax",
-      "version": "0.10.38",
-      "description": "晨光下的天文台映衬今日安排。雾蓝侧栏与白色阅读区分开，常用操作随手可达。",
+      "version": "0.10.39",
+      "description": "麦黄侧栏、杏橘按钮和晨光里的天文台。可在设置中自选强调色和阅读底色。",
       "createdAt": "2026-11-11T03:24:50Z",
-      "updatedAt": "2026-12-14T12:11:51.058Z",
-      "minAppVersion": "0.10.38",
+      "updatedAt": "2026-12-14T13:00:32.424Z",
+      "minAppVersion": "0.10.39",
       "maxAppVersionExclusive": "0.11.0",
       "name": "theme.zip",
-      "sha256": "1755ff4cde6e1cb538a79a1679b8b493ba21f3ddb4caaa8a2e2da5132b30c40d",
+      "sha256": "ade20edf42316e4a2502039bffebd675581bd058157edcfdda9bb3a9d59c92d9",
       "thumbnail": "thumbnail.jpg",
-      "thumbnailSha256": "21e272c911fd3572869b723f28550f748010b987f125716b12f8bc10f7275ec7",
+      "thumbnailSha256": "fb6d3371347dc12a123d892ee2cdcc4fcf560c146baa381fecca4402770acacd",
       "images": [
         {
           "name": "images/01-home.webp",
-          "size": 51374,
-          "sha256": "c46e354f34535197a9e42f0e3a1580bae6bd7c8f2dd382562bc0bd68a0b3a7ec"
+          "size": 46456,
+          "sha256": "b72dca9d6f8e2733892b0e189afd8e20d6e1c489abea48afac1e93d6d5684086"
         },
         {
           "name": "images/02-mono.webp",
-          "size": 45078,
-          "sha256": "b50f63c54cd959aa0fb6018db57d45665eb167a4c6dfb6a213ba0e1fb509cda8"
+          "size": 44126,
+          "sha256": "6359f1b8cc2577e8cabf935198022f5040f70cea6dd18ed459a81f24ead0514c"
         }
       ],
-      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.38/researchgood-theme-default-0.10.38.zip",
-      "downloadSha256": "ca48ae54fada3129ef81ba5816aa936d522d3f9c2b1460fb7b4b27518b1eb84c",
-      "downloadSize": 455619
+      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.39/researchgood-theme-default-0.10.39.zip",
+      "downloadSha256": "2bc3e6fd97d5bd22d3abcaee39f9ec512ee8b4acc25a157ac104c6d432b094d1",
+      "downloadSize": 449774
     },
     {
       "folder": "pencil",
