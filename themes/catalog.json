@@ -1,291 +1,51 @@
 {
   "format": 1,
   "repository": "jiahaomax/ResearcherGood_setup",
-  "batch": "0.10.39",
-  "publishedAt": "2026-12-14T13:00:32.424Z",
+  "batch": "0.10.40",
+  "publishedAt": "2026-12-14T16:42:29.906Z",
   "themes": [
     {
       "folder": "default",
       "title": "默认常规",
       "author": "jiahaomax",
-      "version": "0.10.39",
-      "description": "麦黄侧栏、杏橘按钮和晨光里的天文台。可在设置中自选强调色和阅读底色。",
+      "version": "0.10.40",
+      "description": "淡粉色的天文台工作台。调整强调色时，导航、应用图标和远景一起换色。",
       "createdAt": "2026-11-11T03:24:50Z",
-      "updatedAt": "2026-12-14T13:00:32.424Z",
-      "minAppVersion": "0.10.39",
+      "updatedAt": "2026-12-14T16:42:29.906Z",
+      "minAppVersion": "0.10.40",
       "maxAppVersionExclusive": "0.11.0",
       "name": "theme.zip",
-      "sha256": "ade20edf42316e4a2502039bffebd675581bd058157edcfdda9bb3a9d59c92d9",
+      "sha256": "ba271cfbf9469f04ed8332a8751bfe202baf6699a892634bae355a6823548a63",
       "thumbnail": "thumbnail.jpg",
-      "thumbnailSha256": "fb6d3371347dc12a123d892ee2cdcc4fcf560c146baa381fecca4402770acacd",
+      "thumbnailSha256": "872d1238efac7529f6337fe99d2e66c3271cc53c088f96857df5d09731b687ed",
       "images": [
         {
           "name": "images/01-home.webp",
-          "size": 46456,
-          "sha256": "b72dca9d6f8e2733892b0e189afd8e20d6e1c489abea48afac1e93d6d5684086"
+          "size": 44812,
+          "sha256": "2d9b27824ba30d1c4cda97c06d9c65e564509db2fa4cdf07a63135342f53b696"
         },
         {
           "name": "images/02-mono.webp",
-          "size": 44126,
-          "sha256": "6359f1b8cc2577e8cabf935198022f5040f70cea6dd18ed459a81f24ead0514c"
+          "size": 44246,
+          "sha256": "d5b062bdfb34ee9285f0b2ef32597eb443d81a2e3f11bee0431fd73a626482c7"
         }
       ],
-      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.39/researchgood-theme-default-0.10.39.zip",
-      "downloadSha256": "2bc3e6fd97d5bd22d3abcaee39f9ec512ee8b4acc25a157ac104c6d432b094d1",
-      "downloadSize": 449774
-    },
-    {
-      "folder": "pencil",
-      "title": "手绘风",
-      "author": "jiahaomax",
-      "version": "0.10.32",
-      "description": "双页手账本、研究工具速写、纸纤维质感与双笔触手绘图标。",
-      "createdAt": "2026-11-11T03:24:50Z",
-      "updatedAt": "2026-12-13T16:40:01.882Z",
-      "minAppVersion": "0.10.31",
-      "maxAppVersionExclusive": "0.11.0",
-      "name": "theme.zip",
-      "sha256": "64d95cc98a71259537ada67e7c7e7b1a63611f416c014962cc68a71548b67176",
-      "thumbnail": "thumbnail.jpg",
-      "thumbnailSha256": "00c6b597a6d51a56136ebc88d23e63153288fd9c0826566f78f40b1a65f0c6fd",
-      "images": [
-        {
-          "name": "images/01-home.webp",
-          "size": 99734,
-          "sha256": "a0d49c2ef91d6c73996c41bb41f18ec0108a14a56cfe5cfc6c562fbeca6d7665"
-        },
-        {
-          "name": "images/02-mono.webp",
-          "size": 94350,
-          "sha256": "5ea7a747d5f92a7d4350aaab69aad18b953507483098db9643afa1f34458edf2"
-        }
-      ],
-      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.32/researchgood-theme-pencil-0.10.32.zip",
-      "downloadSha256": "b200d48f26fe21403b62c9c0f670c7bc7b3c74ba69af18ea608e4e3eefef8fff",
-      "downloadSize": 1246431
-    },
-    {
-      "folder": "comic",
-      "title": "漫画分镜",
-      "author": "jiahaomax",
-      "version": "0.10.32",
-      "description": "多格日漫分镜、学术人物群像、印刷网点与硬黑实影。",
-      "createdAt": "2026-11-11T03:24:50Z",
-      "updatedAt": "2026-12-13T16:40:01.882Z",
-      "minAppVersion": "0.10.31",
-      "maxAppVersionExclusive": "0.11.0",
-      "name": "theme.zip",
-      "sha256": "4dd85976f665c2959a44385288318ca04bf13fada4fdec685db0b0ffb0da3d3f",
-      "thumbnail": "thumbnail.jpg",
-      "thumbnailSha256": "386ce1505e9a7b594ad1489b940403969ba3b4c70721288ad87518cf7694b11d",
-      "images": [
-        {
-          "name": "images/01-home.webp",
-          "size": 131024,
-          "sha256": "2ad6220f84b016cc8193c63a9e0129f2966560f469ecfec92110e4ba889c6446"
-        },
-        {
-          "name": "images/02-mono.webp",
-          "size": 110122,
-          "sha256": "c81b269571438a25269c18c2f9359fbab78e07c3f3f1d357f407bea26fdadfe6"
-        }
-      ],
-      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.32/researchgood-theme-comic-0.10.32.zip",
-      "downloadSha256": "7e342618362e494b1a95e3f3f0b142e798f08f269ef6f78a13564177141821c7",
-      "downloadSize": 814064
-    },
-    {
-      "folder": "terminal",
-      "title": "光标终端",
-      "author": "jiahaomax",
-      "version": "0.10.32",
-      "description": "Tiled TUI 暗夜分屏、16×16 像素图标与状态命令行。",
-      "createdAt": "2026-11-11T03:24:50Z",
-      "updatedAt": "2026-12-13T16:40:01.882Z",
-      "minAppVersion": "0.10.31",
-      "maxAppVersionExclusive": "0.11.0",
-      "name": "theme.zip",
-      "sha256": "b278d52b6f57ad38962e97a0b5d7e9ff58d58474f0b027c111458d54bc84fb4d",
-      "thumbnail": "thumbnail.jpg",
-      "thumbnailSha256": "131f26572e3292da6e3031fcd3dffc9d835dfbd8f75facc954a33d32d7d5a780",
-      "images": [
-        {
-          "name": "images/01-home.webp",
-          "size": 35004,
-          "sha256": "2179d5de710449f95487ebafec922ab2fec79267261c086ad7a2185444c21b54"
-        },
-        {
-          "name": "images/02-mono.webp",
-          "size": 32142,
-          "sha256": "ff3fb2c3a39a760023cb050fd31b4557bfc466a2dfb292ff2be8f1e71c28febf"
-        }
-      ],
-      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.32/researchgood-theme-terminal-0.10.32.zip",
-      "downloadSha256": "060daca3813672aa2bc10abbfea2919015f5b7fa1b60cb7baf6657ab3f73960a",
-      "downloadSize": 376457
-    },
-    {
-      "folder": "ink",
-      "title": "山水水墨",
-      "author": "jiahaomax",
-      "version": "0.10.32",
-      "description": "三层水墨拼接、宣纸底衬、浓淡墨朱砂图标与毛笔飞白按钮。",
-      "createdAt": "2026-11-11T03:24:50Z",
-      "updatedAt": "2026-12-13T16:40:01.882Z",
-      "minAppVersion": "0.10.31",
-      "maxAppVersionExclusive": "0.11.0",
-      "name": "theme.zip",
-      "sha256": "31419b19a52062905c8077782f606de1b634a5cfc16f643afb4a08b462b69752",
-      "thumbnail": "thumbnail.jpg",
-      "thumbnailSha256": "bd3f34356b9b02e946065a3d6157e2af850d799b1c79c8204dada4555dabb3f5",
-      "images": [
-        {
-          "name": "images/01-home.webp",
-          "size": 62624,
-          "sha256": "6fc04447b3b9406f2fd7d107909700920fda258bffeac523bfed7935d1a8222a"
-        },
-        {
-          "name": "images/02-mono.webp",
-          "size": 58630,
-          "sha256": "1987825a999794ba33ada041d3bd746cc94523e786e09b8da453e396effdf8a5"
-        }
-      ],
-      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.32/researchgood-theme-ink-0.10.32.zip",
-      "downloadSha256": "c9cd6c72832fc229df4e6144ba04fb1d8826d26fa9ebd5bcd2749c432800f7f3",
-      "downloadSize": 2565733
-    },
-    {
-      "folder": "glass",
-      "title": "液态玻璃",
-      "author": "jiahaomax",
-      "version": "0.10.36",
-      "description": "湖蓝、青绿、绯红三张原创背景均支持静态和动态流光。侧栏和工具组折射光影，阅读区保持清晰。",
-      "createdAt": "2026-11-11T03:24:50Z",
-      "updatedAt": "2026-12-14T10:47:53.589Z",
-      "minAppVersion": "0.10.36",
-      "maxAppVersionExclusive": "0.11.0",
-      "name": "theme.zip",
-      "sha256": "e6a6d53a7e80e86ae24ffcf4722f87ce64c266ca230730ea11ed67904dcc034c",
-      "thumbnail": "thumbnail.jpg",
-      "thumbnailSha256": "a1ae91de580afdcde964daf7bcee9788f65d2818d25989fe3975b9f1eb0507d4",
-      "images": [
-        {
-          "name": "images/01-home.webp",
-          "size": 49812,
-          "sha256": "ae04d2ce2d93004b267d2273e3cf0c4e34ace1e6328a6b97bff8f900b60ab10a"
-        },
-        {
-          "name": "images/02-mono.webp",
-          "size": 38538,
-          "sha256": "3ab167359a455e79bef5dbdd522ed9006348184d49ffe0fa09756d2318e2d6ec"
-        }
-      ],
-      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.36/researchgood-theme-glass-0.10.36.zip",
-      "downloadSha256": "bd714a2c02f48f2958e9351017ac7141b2909dc7e9af22350c330e64ba8af551",
-      "downloadSize": 4043648
-    },
-    {
-      "folder": "eink",
-      "title": "电纸墨水",
-      "author": "jiahaomax",
-      "version": "0.10.32",
-      "description": "Carta 1300 冷银灰 16 阶纯灰度镜像、顶部书签切口栏、Bayer 点阵与反色全刷。",
-      "createdAt": "2026-12-13T16:07:21Z",
-      "updatedAt": "2026-12-13T16:40:01.882Z",
-      "minAppVersion": "0.10.31",
-      "maxAppVersionExclusive": "0.11.0",
-      "name": "theme.zip",
-      "sha256": "c6ac0905193066f7cb61a8d2f737b3f2134840fb13bdda43b190a9d8ca97b741",
-      "thumbnail": "thumbnail.jpg",
-      "thumbnailSha256": "4c3bb26e9616e388470d0c48e42da2be7d3b6ff85fe2f302d23c9fc54a7741b1",
-      "images": [
-        {
-          "name": "images/01-home.webp",
-          "size": 38792,
-          "sha256": "2a55fdbde2297e278c2ecfae37dc14efc9bd6c31f143aa1888da6dc81cd53111"
-        },
-        {
-          "name": "images/02-mono.webp",
-          "size": 38758,
-          "sha256": "dc9a4abac946ba3a85cc963fe597f222074226f4538a7f9b79944e4fe098e76e"
-        }
-      ],
-      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.32/researchgood-theme-eink-0.10.32.zip",
-      "downloadSha256": "5ded93dc4d5544e434dcd1224d4dac43aa5a5e0f3332bbaa5911ac84b5c04149",
-      "downloadSize": 377953
-    },
-    {
-      "folder": "gruvbox",
-      "title": "复古暖炭",
-      "author": "jiahaomax",
-      "version": "0.10.32",
-      "description": "70 年代模拟实验台、3D 机械键帽竖轨、暖钨丝翻页钟与内凹仪表舱。",
-      "createdAt": "2026-12-13T16:07:21Z",
-      "updatedAt": "2026-12-13T16:40:01.882Z",
-      "minAppVersion": "0.10.31",
-      "maxAppVersionExclusive": "0.11.0",
-      "name": "theme.zip",
-      "sha256": "250152fac1a5563230b261f80ab2ba377b7410541d224db556d4e6626a3d8815",
-      "thumbnail": "thumbnail.jpg",
-      "thumbnailSha256": "fe91d8ce84524c209412238d87280178561cab4db8c8d4a9345f816d84d0276e",
-      "images": [
-        {
-          "name": "images/01-home.webp",
-          "size": 40966,
-          "sha256": "f65841c0bfc985b1c50086066f1a3f37ecca95e28212edbf55e7261983111539"
-        },
-        {
-          "name": "images/02-mono.webp",
-          "size": 35854,
-          "sha256": "fc7e72e94082e84b84a31656a127310f1eaf4116c98c400f87c06bd1df0e1260"
-        }
-      ],
-      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.32/researchgood-theme-gruvbox-0.10.32.zip",
-      "downloadSha256": "8f211ffbbbb1ed35b3c7bbbb34cc289914b3666b8e15dd8a3ca1a524601ae15d",
-      "downloadSize": 381075
-    },
-    {
-      "folder": "mocha",
-      "title": "慕斯拿铁",
-      "author": "jiahaomax",
-      "version": "0.10.32",
-      "description": "深夜咖啡馆无边框 Bento 便当盒、底部居中悬浮拿铁 Dock 与马卡龙四色柔光。",
-      "createdAt": "2026-12-13T16:07:21Z",
-      "updatedAt": "2026-12-13T16:40:01.882Z",
-      "minAppVersion": "0.10.31",
-      "maxAppVersionExclusive": "0.11.0",
-      "name": "theme.zip",
-      "sha256": "c75f607e1c975d38e241ff891fbc3a25a726f2591b09ce8d49cc089af16fe01a",
-      "thumbnail": "thumbnail.jpg",
-      "thumbnailSha256": "17b3f88348570a53d4248a31939b8c21382b9f7314d342c815088f2713635c29",
-      "images": [
-        {
-          "name": "images/01-home.webp",
-          "size": 39236,
-          "sha256": "7a5bf0f7cd48bc7003d79ebf654c70ce90353f1c77fba0d9a06aa598855c5cc2"
-        },
-        {
-          "name": "images/02-mono.webp",
-          "size": 35936,
-          "sha256": "006c0cafdade9dfde543ea029ea10abda8d3cd0b4776a6db6b63751b8fc03b9a"
-        }
-      ],
-      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.32/researchgood-theme-mocha-0.10.32.zip",
-      "downloadSha256": "31d8c2e8caf26fea6ec5be777dd367938a3b2b093d0c9987c7ec590486d07d19",
-      "downloadSize": 378819
+      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.40/researchgood-theme-default-0.10.40.zip",
+      "downloadSha256": "d7ac1b4b6ce8e0365acd053c505047482d54b438834e6ef70c4274774f5be837",
+      "downloadSize": 448265
     },
     {
       "folder": "maodie",
       "title": "耄耋",
       "author": "jiahaomax",
-      "version": "0.10.32",
+      "version": "0.10.40",
       "description": "博古架研究所的圆头耄耋，表情导航、档案纸签菜单与暖纸记录栏。",
       "createdAt": "2026-12-13T16:07:21Z",
-      "updatedAt": "2026-12-13T16:40:01.882Z",
-      "minAppVersion": "0.10.31",
+      "updatedAt": "2026-12-14T16:42:29.906Z",
+      "minAppVersion": "0.10.40",
       "maxAppVersionExclusive": "0.11.0",
       "name": "theme.zip",
-      "sha256": "ee35943689057b843d11f521bcfb5c336aa2963d9258d4a2d15a7f22b2520237",
+      "sha256": "2f2780d1c04a582417b8a93680168f019488128f44a6a2d9f4be05f028fe067d",
       "thumbnail": "thumbnail.jpg",
       "thumbnailSha256": "f077d94b1e242522f3586ff758a51feb8ff53e54277fec479e1ef107e5c51aa7",
       "images": [
@@ -300,99 +60,9 @@
           "sha256": "e5a48d648e52f0fdc5c4e449e9d17c6e7ed79a11eac8b24c96104ff78376421e"
         }
       ],
-      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.32/researchgood-theme-maodie-0.10.32.zip",
-      "downloadSha256": "50e483150376409360801ec6a73cc9aa529dddbac47ad0eed527e24ba2b8180e",
-      "downloadSize": 2142172
-    },
-    {
-      "folder": "jelly",
-      "title": "果冻",
-      "author": "jiahaomax",
-      "version": "0.10.32",
-      "description": "柔软轮廓、轻盈色面与单色剪影。",
-      "createdAt": "2026-11-11T03:24:50Z",
-      "updatedAt": "2026-12-13T16:40:01.882Z",
-      "minAppVersion": "0.10.5",
-      "maxAppVersionExclusive": "0.11.0",
-      "name": "theme.zip",
-      "sha256": "06850e65e14fed71a9f631d59d875ffd754c872a130cc92424ea658e8ce3334a",
-      "thumbnail": "thumbnail.jpg",
-      "thumbnailSha256": "7e453d880a7c723dae5faae455b477ca1d94cf6368fe567b81999810b7a19c18",
-      "images": [
-        {
-          "name": "images/01-home.webp",
-          "size": 26362,
-          "sha256": "3c2c21407c22613c3d302b47394837d75b07342c779dd732daace51e4c7210c3"
-        },
-        {
-          "name": "images/02-mono.webp",
-          "size": 22688,
-          "sha256": "f42209c9afc43769a0762a7b673da9b2ea283d971eae1a9c2ecb7d6abaf089aa"
-        }
-      ],
-      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.32/researchgood-theme-jelly-0.10.32.zip",
-      "downloadSha256": "0411f865088657d4d3af08a1e02e1223240846ec1b06ee88e7ca462702f67c41",
-      "downloadSize": 346863
-    },
-    {
-      "folder": "industrial",
-      "title": "工业",
-      "author": "jiahaomax",
-      "version": "0.10.32",
-      "description": "工单结构、金属边线与铜色细节。",
-      "createdAt": "2026-11-11T03:24:50Z",
-      "updatedAt": "2026-12-13T16:40:01.882Z",
-      "minAppVersion": "0.10.5",
-      "maxAppVersionExclusive": "0.11.0",
-      "name": "theme.zip",
-      "sha256": "634e810629c790f8ccec9c7529dd82a8fadbfb7e93ab852fc2b2c2065d77593e",
-      "thumbnail": "thumbnail.jpg",
-      "thumbnailSha256": "0ea6ac2940cc56e2d8d9b550b242d7a1f82c38f873929ffc77920fa1bbd38ffe",
-      "images": [
-        {
-          "name": "images/01-home.webp",
-          "size": 65614,
-          "sha256": "29646734cb241df8c49d1af716236d3c9a768f32c50cbc0ccd3dc498e3dc145b"
-        },
-        {
-          "name": "images/02-mono.webp",
-          "size": 62694,
-          "sha256": "74e016e8db00e9da91179afffacda966b69a333aa9d3c85bb1ca67e2fac0d245"
-        }
-      ],
-      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.32/researchgood-theme-industrial-0.10.32.zip",
-      "downloadSha256": "ff243f826c7ebc95df7cd7e5fbd086b74e9c931370541a75982b61708aec1609",
-      "downloadSize": 2141468
-    },
-    {
-      "folder": "studio",
-      "title": "悬浮工作室",
-      "author": "jiahaomax",
-      "version": "0.10.32",
-      "description": "建筑细线与轻盈悬浮工作层。",
-      "createdAt": "2026-11-11T03:24:50Z",
-      "updatedAt": "2026-12-13T16:40:01.882Z",
-      "minAppVersion": "0.10.5",
-      "maxAppVersionExclusive": "0.11.0",
-      "name": "theme.zip",
-      "sha256": "9b54fd7195f24374aa14d05ed1f88b05ec9a1dacf79a133fd2551c2e41dfc3db",
-      "thumbnail": "thumbnail.jpg",
-      "thumbnailSha256": "103a8cf4f1aa8013ab32b97dda817f3cfe9306b9e97839097ca508eebc78e194",
-      "images": [
-        {
-          "name": "images/01-home.webp",
-          "size": 58802,
-          "sha256": "e88bdb40f5161994e18744e8324cabf84665f30b7c0e4c778dfd328c4dd84dce"
-        },
-        {
-          "name": "images/02-mono.webp",
-          "size": 51670,
-          "sha256": "e3472884f94493646281d08a502af9e8b8a782737be4776c4b708154b7058e24"
-        }
-      ],
-      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.32/researchgood-theme-studio-0.10.32.zip",
-      "downloadSha256": "dab5c38513c9e8907b2438d2d290dccbab82287088093a7369e6f3e7b2c16a51",
-      "downloadSize": 2164498
+      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.40/researchgood-theme-maodie-0.10.40.zip",
+      "downloadSha256": "23108865eafc074799a41bf266bf7ee092696a12ad8dfe1ddd5e827744d658c9",
+      "downloadSize": 1952989
     }
   ]
 }

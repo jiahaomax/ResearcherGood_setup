@@ -2,17 +2,17 @@
 
 开发者　jiahaomax
 
-麦黄侧栏、杏橘按钮和晨光里的天文台。可在设置中自选强调色和阅读底色。
+淡粉色的天文台工作台。调整强调色时，导航、应用图标和远景一起换色。
 
-[下载主题包](https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.39/researchgood-theme-default-0.10.39.zip)　·　[返回全部主题](../)
+[下载主题包](https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.40/researchgood-theme-default-0.10.40.zip)　·　[返回全部主题](../)
 
 | 主题信息 | 详情 |
 | --- | --- |
-| 主题版本 | 0.10.39 |
+| 主题版本 | 0.10.40 |
 | 首次发布 | 2026-11-11 11:24（北京时间） |
-| 最后更新 | 2026-12-14 21:00（北京时间） |
-| 软件兼容范围 | 0.10.39 起，低于 0.11.0 |
-| 下载大小 | 439 KB |
+| 最后更新 | 2026-12-15 00:42（北京时间） |
+| 软件兼容范围 | 0.10.40 起，低于 0.11.0 |
+| 下载大小 | 438 KB |
 
 ## 彩色首页
 
@@ -26,4 +26,4 @@
 
 下载包 SHA-256
 
-2bc3e6fd97d5bd22d3abcaee39f9ec512ee8b4acc25a157ac104c6d432b094d1
+d7ac1b4b6ce8e0365acd053c505047482d54b438834e6ef70c4274774f5be837
