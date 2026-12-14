@@ -1,68 +1,68 @@
 {
   "format": 1,
   "repository": "jiahaomax/ResearcherGood_setup",
-  "batch": "0.10.40",
-  "publishedAt": "2026-12-14T16:42:29.906Z",
+  "batch": "0.10.42",
+  "publishedAt": "2026-12-14T17:46:54.034Z",
   "themes": [
     {
       "folder": "default",
       "title": "默认常规",
       "author": "jiahaomax",
-      "version": "0.10.40",
-      "description": "淡粉色的天文台工作台。调整强调色时，导航、应用图标和远景一起换色。",
+      "version": "0.10.42",
+      "description": "杏橘色的天文台工作台。调整强调色时，导航、应用图标和远景一起换色。",
       "createdAt": "2026-11-11T03:24:50Z",
-      "updatedAt": "2026-12-14T16:42:29.906Z",
-      "minAppVersion": "0.10.40",
+      "updatedAt": "2026-12-14T17:46:54.034Z",
+      "minAppVersion": "0.10.42",
       "maxAppVersionExclusive": "0.11.0",
       "name": "theme.zip",
-      "sha256": "ba271cfbf9469f04ed8332a8751bfe202baf6699a892634bae355a6823548a63",
+      "sha256": "beb3fc44e19684b7c08fdc7be6ceab25de81eb8e8bd4c9907b9f4f8dfe491f0d",
       "thumbnail": "thumbnail.jpg",
-      "thumbnailSha256": "872d1238efac7529f6337fe99d2e66c3271cc53c088f96857df5d09731b687ed",
+      "thumbnailSha256": "239a7b540146883c4820217fcbfade21be6588f112def6b4ab653a13f4d0c5ea",
       "images": [
         {
           "name": "images/01-home.webp",
-          "size": 44812,
-          "sha256": "2d9b27824ba30d1c4cda97c06d9c65e564509db2fa4cdf07a63135342f53b696"
+          "size": 43436,
+          "sha256": "42c9b39d467c66b266a23314b303171350866b0d2f150a78198fac7d941faddd"
         },
         {
           "name": "images/02-mono.webp",
-          "size": 44246,
-          "sha256": "d5b062bdfb34ee9285f0b2ef32597eb443d81a2e3f11bee0431fd73a626482c7"
+          "size": 40948,
+          "sha256": "3a0f448068e08aa45ad49f634297578cc72e972023db7d61f2ee2629d7b14964"
         }
       ],
-      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.40/researchgood-theme-default-0.10.40.zip",
-      "downloadSha256": "d7ac1b4b6ce8e0365acd053c505047482d54b438834e6ef70c4274774f5be837",
-      "downloadSize": 448265
+      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.42/researchgood-theme-default-0.10.42.zip",
+      "downloadSha256": "7d542e5484520e83d5c2d483ea6d02e523abe227821501274d5f13871aca4752",
+      "downloadSize": 443161
     },
     {
       "folder": "maodie",
       "title": "耄耋",
       "author": "jiahaomax",
-      "version": "0.10.40",
+      "version": "0.10.42",
       "description": "博古架研究所的圆头耄耋，表情导航、档案纸签菜单与暖纸记录栏。",
       "createdAt": "2026-12-13T16:07:21Z",
-      "updatedAt": "2026-12-14T16:42:29.906Z",
-      "minAppVersion": "0.10.40",
+      "updatedAt": "2026-12-14T17:46:54.034Z",
+      "minAppVersion": "0.10.42",
       "maxAppVersionExclusive": "0.11.0",
       "name": "theme.zip",
-      "sha256": "2f2780d1c04a582417b8a93680168f019488128f44a6a2d9f4be05f028fe067d",
+      "sha256": "0a42d3892669a8c6f7aeda8edac2f77196616e046bd58ae4bd68c61d07a208bb",
       "thumbnail": "thumbnail.jpg",
-      "thumbnailSha256": "f077d94b1e242522f3586ff758a51feb8ff53e54277fec479e1ef107e5c51aa7",
+      "thumbnailSha256": "c305467ec9c4a1b57e9a5cb2e82caf8221dd7a47fb36c6e2f65796c8d1825ee7",
       "images": [
         {
           "name": "images/01-home.webp",
-          "size": 66856,
-          "sha256": "abc6455c1274a16c961aed1af85225407f0ef819483d4a05e2d327cfd72fe1e3"
+          "size": 57178,
+          "sha256": "7c3bd6daf7e89834ac96f0a5d5f4568f469e0464d650e8c551c4ac80c69595d4"
         },
         {
           "name": "images/02-mono.webp",
-          "size": 57534,
-          "sha256": "e5a48d648e52f0fdc5c4e449e9d17c6e7ed79a11eac8b24c96104ff78376421e"
+          "size": 48986,
+          "sha256": "93d9cc9a431546aa4fa562d05802b82fc11317336e38e8950d6af13fd158f0dd"
         }
       ],
-      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.40/researchgood-theme-maodie-0.10.40.zip",
-      "downloadSha256": "23108865eafc074799a41bf266bf7ee092696a12ad8dfe1ddd5e827744d658c9",
-      "downloadSize": 1952989
+      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.42/researchgood-theme-maodie-0.10.42.zip",
+      "downloadSha256": "6f4def2763e1cb823665d2a25600cec13c3affb1ac0a78b616597ce62f8c246e",
+      "downloadSize": 1927892
     }
   ]
 }
