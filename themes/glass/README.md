@@ -2,17 +2,17 @@
 
 开发者　jiahaomax
 
-低雾极清透核心、Snell 凸镜 RGB 色散折射与双端原生适配。
+湖蓝、青绿、绯红三张原创背景均支持静态和动态流光。侧栏和工具组折射光影，阅读区保持清晰。
 
-[下载主题包](https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.32/researchgood-theme-glass-0.10.32.zip)　·　[返回全部主题](../)
+[下载主题包](https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.36/researchgood-theme-glass-0.10.36.zip)　·　[返回全部主题](../)
 
 | 主题信息 | 详情 |
 | --- | --- |
-| 主题版本 | 0.10.32 |
+| 主题版本 | 0.10.36 |
 | 首次发布 | 2026-11-11 11:24（北京时间） |
-| 最后更新 | 2026-12-14 00:40（北京时间） |
-| 软件兼容范围 | 0.10.31 起，低于 0.11.0 |
-| 下载大小 | 1,433 KB |
+| 最后更新 | 2026-12-14 18:47（北京时间） |
+| 软件兼容范围 | 0.10.36 起，低于 0.11.0 |
+| 下载大小 | 3,949 KB |
 
 ## 彩色首页
 
@@ -26,4 +26,4 @@
 
 下载包 SHA-256
 
-d1d16e4e7c02ea184df16e637c7c069a113617c56868890062321a16675636f6
+bd714a2c02f48f2958e9351017ac7141b2909dc7e9af22350c330e64ba8af551

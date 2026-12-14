@@ -1,8 +1,8 @@
 {
   "format": 1,
   "repository": "jiahaomax/ResearcherGood_setup",
-  "batch": "0.10.32",
-  "publishedAt": "2026-12-13T16:40:01.882Z",
+  "batch": "0.10.36",
+  "publishedAt": "2026-12-14T10:47:53.589Z",
   "themes": [
     {
       "folder": "default",
@@ -158,31 +158,31 @@
       "folder": "glass",
       "title": "液态玻璃",
       "author": "jiahaomax",
-      "version": "0.10.32",
-      "description": "低雾极清透核心、Snell 凸镜 RGB 色散折射与双端原生适配。",
+      "version": "0.10.36",
+      "description": "湖蓝、青绿、绯红三张原创背景均支持静态和动态流光。侧栏和工具组折射光影，阅读区保持清晰。",
       "createdAt": "2026-11-11T03:24:50Z",
-      "updatedAt": "2026-12-13T16:40:01.882Z",
-      "minAppVersion": "0.10.31",
+      "updatedAt": "2026-12-14T10:47:53.589Z",
+      "minAppVersion": "0.10.36",
       "maxAppVersionExclusive": "0.11.0",
       "name": "theme.zip",
-      "sha256": "75b0ebfa910181eecffb17651992268ff17f3acaecf2343b865259327a179c86",
+      "sha256": "e6a6d53a7e80e86ae24ffcf4722f87ce64c266ca230730ea11ed67904dcc034c",
       "thumbnail": "thumbnail.jpg",
-      "thumbnailSha256": "858ec999002ff91d36dcd54602e60dfceb17f8d62e73dd11b422d81ac5ad044a",
+      "thumbnailSha256": "a1ae91de580afdcde964daf7bcee9788f65d2818d25989fe3975b9f1eb0507d4",
       "images": [
         {
           "name": "images/01-home.webp",
-          "size": 89630,
-          "sha256": "9e24538498ff896b4d2e07027d753927f6c01efb03753fbd450a7094eddb42c4"
+          "size": 49812,
+          "sha256": "ae04d2ce2d93004b267d2273e3cf0c4e34ace1e6328a6b97bff8f900b60ab10a"
         },
         {
           "name": "images/02-mono.webp",
-          "size": 68308,
-          "sha256": "643af42256be8a5a87739315a399b580c15dd78d875151a8fd699c21b6844ea6"
+          "size": 38538,
+          "sha256": "3ab167359a455e79bef5dbdd522ed9006348184d49ffe0fa09756d2318e2d6ec"
         }
       ],
-      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.32/researchgood-theme-glass-0.10.32.zip",
-      "downloadSha256": "d1d16e4e7c02ea184df16e637c7c069a113617c56868890062321a16675636f6",
-      "downloadSize": 1467616
+      "download": "https://github.com/jiahaomax/ResearcherGood_setup/releases/download/themes-v0.10.36/researchgood-theme-glass-0.10.36.zip",
+      "downloadSha256": "bd714a2c02f48f2958e9351017ac7141b2909dc7e9af22350c330e64ba8af551",
+      "downloadSize": 4043648
     },
     {
       "folder": "eink",

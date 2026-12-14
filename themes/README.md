@@ -13,7 +13,7 @@
 | [<img src="comic/thumbnail.jpg" width="210" alt="漫画分镜"/>](comic/) | [**漫画分镜**](comic/) · 0.10.32<br>多格日漫分镜、学术人物群像、印刷网点与硬黑实影。 | jiahaomax | 2026-12-14 00:40 |
 | [<img src="terminal/thumbnail.jpg" width="210" alt="光标终端"/>](terminal/) | [**光标终端**](terminal/) · 0.10.32<br>Tiled TUI 暗夜分屏、16×16 像素图标与状态命令行。 | jiahaomax | 2026-12-14 00:40 |
 | [<img src="ink/thumbnail.jpg" width="210" alt="山水水墨"/>](ink/) | [**山水水墨**](ink/) · 0.10.32<br>三层水墨拼接、宣纸底衬、浓淡墨朱砂图标与毛笔飞白按钮。 | jiahaomax | 2026-12-14 00:40 |
-| [<img src="glass/thumbnail.jpg" width="210" alt="液态玻璃"/>](glass/) | [**液态玻璃**](glass/) · 0.10.32<br>低雾极清透核心、Snell 凸镜 RGB 色散折射与双端原生适配。 | jiahaomax | 2026-12-14 00:40 |
+| [<img src="glass/thumbnail.jpg" width="210" alt="液态玻璃"/>](glass/) | [**液态玻璃**](glass/) · 0.10.36<br>湖蓝、青绿、绯红三张原创背景均支持静态和动态流光。侧栏和工具组折射光影，阅读区保持清晰。 | jiahaomax | 2026-12-14 18:47 |
 | [<img src="eink/thumbnail.jpg" width="210" alt="电纸墨水"/>](eink/) | [**电纸墨水**](eink/) · 0.10.32<br>Carta 1300 冷银灰 16 阶纯灰度镜像、顶部书签切口栏、Bayer 点阵与反色全刷。 | jiahaomax | 2026-12-14 00:40 |
 | [<img src="gruvbox/thumbnail.jpg" width="210" alt="复古暖炭"/>](gruvbox/) | [**复古暖炭**](gruvbox/) · 0.10.32<br>70 年代模拟实验台、3D 机械键帽竖轨、暖钨丝翻页钟与内凹仪表舱。 | jiahaomax | 2026-12-14 00:40 |
 | [<img src="mocha/thumbnail.jpg" width="210" alt="慕斯拿铁"/>](mocha/) | [**慕斯拿铁**](mocha/) · 0.10.32<br>深夜咖啡馆无边框 Bento 便当盒、底部居中悬浮拿铁 Dock 与马卡龙四色柔光。 | jiahaomax | 2026-12-14 00:40 |
