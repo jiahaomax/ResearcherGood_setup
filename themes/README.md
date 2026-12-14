@@ -8,7 +8,7 @@
 
 | 首页预览 | 主题与介绍 | 开发者 | 最近更新 |
 | --- | --- | --- | --- |
-| [<img src="default/thumbnail.jpg" width="210" alt="默认常规"/>](default/) | [**默认常规**](default/) · 0.10.32<br>微信 4.0 极简浅灰侧轨、半分割细线、点击绿填图标与纯净绿白桌面。 | jiahaomax | 2026-12-14 00:40 |
+| [<img src="default/thumbnail.jpg" width="210" alt="默认常规"/>](default/) | [**默认常规**](default/) · 0.10.38<br>晨光下的天文台映衬今日安排。雾蓝侧栏与白色阅读区分开，常用操作随手可达。 | jiahaomax | 2026-12-14 20:11 |
 | [<img src="pencil/thumbnail.jpg" width="210" alt="手绘风"/>](pencil/) | [**手绘风**](pencil/) · 0.10.32<br>双页手账本、研究工具速写、纸纤维质感与双笔触手绘图标。 | jiahaomax | 2026-12-14 00:40 |
 | [<img src="comic/thumbnail.jpg" width="210" alt="漫画分镜"/>](comic/) | [**漫画分镜**](comic/) · 0.10.32<br>多格日漫分镜、学术人物群像、印刷网点与硬黑实影。 | jiahaomax | 2026-12-14 00:40 |
 | [<img src="terminal/thumbnail.jpg" width="210" alt="光标终端"/>](terminal/) | [**光标终端**](terminal/) · 0.10.32<br>Tiled TUI 暗夜分屏、16×16 像素图标与状态命令行。 | jiahaomax | 2026-12-14 00:40 |
